@@ -1,0 +1,22 @@
+{
+  "name": "simple-contacts-book-app",
+  "version": "1.0.0",
+  "description": "A minimal contacts-book REST API with CRUD operations, built with Node.js, Express, and SQLite.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.4.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0",
+    "vitest": "^1.6.0"
+  }
+}

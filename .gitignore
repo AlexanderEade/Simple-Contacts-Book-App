@@ -1,0 +1,8 @@
+node_modules/
+contacts.db
+*.db-shm
+*.db-wal
+# Exclude the certificate (contains private key)
+server.pem
+/tmp/key.pem
+/tmp/cert.pem

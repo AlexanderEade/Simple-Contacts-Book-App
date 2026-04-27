@@ -1,0 +1,17 @@
+services:
+  contacts-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: contacts-api
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+    volumes:
+      # Persist the SQLite database file outside the container
+      - contacts-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  contacts-data:
